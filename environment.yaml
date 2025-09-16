@@ -1,0 +1,11 @@
+# conda env create -yf environment.yaml -p ./.conda && conda activate ./.conda
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python>=3.13
+  - ipykernel
+  - pip
+  - pip:
+    - -r requirements.txt
